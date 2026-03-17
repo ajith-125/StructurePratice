@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../StructurePratice.Application/StructurePratice.Application.csproj" />
+  <Project Path="../StructurePratice.Domain/StructurePratice.Domain.csproj" />
+  <Project Path="../StructurePratice.Infrastructure/StructurePratice.Infrastructure.csproj" />
+  <Project Path="StructurePratice.Api.csproj" />
+</Solution>
